@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <CL_Spotlights>Spotlight</CL_Spotlights>
+  <CL_SpotlightsDesc>Warm ceiling spotlights. Right-click to choose a type.</CL_SpotlightsDesc>
+  <CL_Fluorescents>Fluorescent light</CL_Fluorescents>
+  <CL_FluorescentsDesc>Clean white ceiling tubes. Right-click to choose a type.</CL_FluorescentsDesc>
+  <CL_NeedsRoof>Needs a roof.</CL_NeedsRoof>
+  <CL_NotOnWalls>Cannot be mounted over walls or doors.</CL_NotOnWalls>
+  <CL_AlreadyLight>There is already a ceiling light here.</CL_AlreadyLight>
+  <CL_Strength>{0}: {1}%</CL_Strength>
+  <CL_StrengthDesc>How far each ceiling light reaches, compared with normal. Power use stays the same.</CL_StrengthDesc>
+  <CL_Reset>Reset all to default</CL_Reset>
+</LanguageData>

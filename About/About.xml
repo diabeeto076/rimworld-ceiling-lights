@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Ceiling Lights</name>
+  <author>diabeeto076</author>
+  <packageId>hieronymuski.CeilingLights</packageId>
+  <modVersion>1.3.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Light your rooms from above, without giving up floor space.
+
+SPOTLIGHTS (warm light)
+- Single spot (1x1)
+- Track spots (1x2), three in a row
+- Cross spots (2x2), one pointing each way
+
+FLUORESCENT LIGHTS (clean white light)
+- 1x1, two tubes
+- 1x2, two long tubes
+- 2x2, two tubes in the middle, lighting a larger area
+
+One build menu button per family, under Furniture: right-click it to choose the type.
+All lights rotate, need power and a roof, and let colonists and furniture sit underneath. Research advanced lights to change their colour. The strength of each light can be set from 50% to 200% in Mod options.</description>
+</ModMetaData>

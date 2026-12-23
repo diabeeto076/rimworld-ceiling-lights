@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef Name="CL_CeilingLightBase" ParentName="BuildingBase" Abstract="True">
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <fillPercent>0</fillPercent>
+    <rotatable>true</rotatable>
+    <clearBuildingArea>false</clearBuildingArea>
+    <blockWind>false</blockWind>
+    <tickerType>Rare</tickerType>
+    <designationCategory>Furniture</designationCategory>
+    <canGenerateDefaultDesignator>false</canGenerateDefaultDesignator>
+    <researchPrerequisites><li>Electricity</li></researchPrerequisites>
+    <placeWorkers><li>CeilingLights.PlaceWorker_CeilingLight</li></placeWorkers>
+    <building>
+      <isEdifice>false</isEdifice>
+    </building>
+  </ThingDef>
+
+  <ThingDef ParentName="CL_CeilingLightBase">
+    <defName>CL_SpotSingle</defName>
+    <label>single spot</label>
+    <description>One warm spot on a round ceiling mount. Mounted on the ceiling, so it needs a roof, and people walk underneath. The colour can be changed once advanced lights are researched.</description>
+    <size>(1,1)</size>
+    <uiOrder>2010</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/CeilingLights/SpotSingle</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList><Steel>20</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>20</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>7</glowRadius>
+        <glowColor>(255,196,110,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li><compClass>CeilingLights.CompCeilingLight</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="CL_CeilingLightBase">
+    <defName>CL_SpotTrack</defName>
+    <label>track spots</label>
+    <description>Three warm spots on a short ceiling rail. Mounted on the ceiling, so it needs a roof, and people walk underneath. The colour can be changed once advanced lights are researched.</description>
+    <size>(1,2)</size>
+    <uiOrder>2011</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/CeilingLights/SpotTrack</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList><Steel>40</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>45</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>10</glowRadius>
+        <glowColor>(255,196,110,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li><compClass>CeilingLights.CompCeilingLight</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="CL_CeilingLightBase">
+    <defName>CL_SpotCross</defName>
+    <label>cross spots</label>
+    <description>Four warm spots around a central mount, one pointing each way. Mounted on the ceiling, so it needs a roof, and people walk underneath. The colour can be changed once advanced lights are researched.</description>
+    <size>(2,2)</size>
+    <uiOrder>2012</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/CeilingLights/SpotCross</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>600</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList><Steel>60</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>60</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>12</glowRadius>
+        <glowColor>(255,196,110,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li><compClass>CeilingLights.CompCeilingLight</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="CL_CeilingLightBase">
+    <defName>CL_TubeSingle</defName>
+    <label>fluorescent light (1x1)</label>
+    <description>Two short fluorescent tubes with a clean white light. Mounted on the ceiling, so it needs a roof, and people walk underneath. The colour can be changed once advanced lights are researched.</description>
+    <size>(1,1)</size>
+    <uiOrder>2013</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/CeilingLights/TubeSingle</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>425</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList><Steel>25</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>25</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>9</glowRadius>
+        <glowColor>(230,238,245,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li><compClass>CeilingLights.CompCeilingLight</compClass></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="CL_CeilingLightBase">
+    <defName>CL_TubeDouble</defName>
+    <label>fluorescent light (1x2)</label>
+    <description>Two long fluorescent tubes with a clean white light. Mounted on the ceiling, so it needs a roof, and people walk underneath. The colour can be changed once advanced lights are researched.</description>
+    <size>(2,1)</size>
+    <uiOrder>2014</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/CeilingLights/TubeDouble</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(2,1)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>500</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList><Steel>40</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>45</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>12</glowRadius>
+        <glowColor>(230,238,245,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li><compClass>CeilingLights.CompCeilingLight</compClass></li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="CL_CeilingLightBase">
+    <defName>CL_TubeQuad</defName>
+    <label>fluorescent light (2x2)</label>
+    <description>Two short fluorescent tubes in the middle of a 2x2 area, lighting a larger space. Mounted on the ceiling, so it needs a roof, and people walk underneath. The colour can be changed once advanced lights are researched.</description>
+    <size>(2,2)</size>
+    <uiOrder>2015</uiOrder>
+    <graphicData>
+      <texPath>Things/Building/CeilingLights/TubeQuad</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <WorkToBuild>600</WorkToBuild>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList><Steel>60</Steel></costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>60</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Glower">
+        <glowRadius>14</glowRadius>
+        <glowColor>(230,238,245,0)</glowColor>
+        <colorPickerEnabled>true</colorPickerEnabled>
+      </li>
+      <li><compClass>CeilingLights.CompCeilingLight</compClass></li>
+    </comps>
+  </ThingDef>
+</Defs>
