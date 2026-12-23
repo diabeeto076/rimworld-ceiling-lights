@@ -1,0 +1,25 @@
+[h1]Ceiling Lights[/h1]
+Light your rooms from above, without giving up any floor space. Colonists and furniture fit right underneath.
+
+[h2]Spotlights (warm light)[/h2]
+[list]
+[*][b]Single spot[/b] (1x1)
+[*][b]Track spots[/b] (1x2): three in a row
+[*][b]Cross spots[/b] (2x2): one pointing each way
+[/list]
+
+[h2]Fluorescent lights (clean white light)[/h2]
+[list]
+[*][b]Small[/b] (1x1): two tubes
+[*][b]Long[/b] (1x2): two long tubes
+[*][b]Large[/b] (2x2): two tubes in the middle, lighting a wider area
+[/list]
+
+[h2]How it works[/h2]
+[list]
+[*]One build button per family, under Furniture. [b]Right-click[/b] it to choose the type.
+[*]All lights can be rotated.
+[*]They need power and a roof.
+[*]Research advanced lights to change their colour.
+[*]Set the strength of each light from 50% to 200% in Mod options.
+[/list]
